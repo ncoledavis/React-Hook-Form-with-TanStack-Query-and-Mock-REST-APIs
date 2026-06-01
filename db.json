@@ -1,0 +1,33 @@
+{
+  "profiles": [
+    {
+      "id": "1",
+      "username": "jdoe",
+      "email": "jdoe@example.com",
+      "bio": "Full-stack developer who loves clean code and great coffee.",
+      "notifications": true
+    },
+    {
+      "id": "2",
+      "username": "asmith",
+      "email": "asmith@example.com",
+      "bio": "UX designer passionate about accessible interfaces.",
+      "notifications": false
+    },
+    {
+      "username": "dfswaf",
+      "email": "jfhdsa@yahoo.com",
+      "bio": "dasf",
+      "notifications": true,
+      "id": "H2Lx8a_GCR4"
+    },
+    {
+      "username": "asdf",
+      "email": "asdf@yahoo.com",
+      "bio": "Weirdo",
+      "notifications": true,
+      "id": "oZf4fOMrIJI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
